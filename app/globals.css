@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --foreground: #09090b;
+  --surface: #f4f4f5;
+  --surface-hover: #e4e4e7;
+  --border: #e4e4e7;
+  --border-subtle: #f4f4f5;
+  --muted: #71717a;
+  --muted-foreground: #a1a1aa;
+  --accent: #7c3aed;
+  --accent-light: #8b5cf6;
+  --accent-surface: rgba(124, 58, 237, 0.08);
+  --accent-border: rgba(124, 58, 237, 0.15);
+  --code-bg: #fafafa;
+}
+
+.dark {
+  --background: #09090b;
+  --foreground: #fafafa;
+  --surface: #18181b;
+  --surface-hover: #27272a;
+  --border: #27272a;
+  --border-subtle: #1e1e22;
+  --muted: #a1a1aa;
+  --muted-foreground: #71717a;
+  --accent: #8b5cf6;
+  --accent-light: #a78bfa;
+  --accent-surface: rgba(139, 92, 246, 0.1);
+  --accent-border: rgba(139, 92, 246, 0.2);
+  --code-bg: #0c0c0e;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: var(--border);
+  border-radius: 3px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background-color: var(--muted-foreground);
+}
+
+/* Reusable interactive button style */
+.nav-btn {
+  color: var(--muted);
+  background: transparent;
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+.nav-btn:hover {
+  color: var(--foreground);
+  background: var(--surface);
+}
+.nav-btn:disabled {
+  opacity: 0.25;
+  pointer-events: none;
+}
+
+.dropdown-item {
+  color: var(--muted);
+  background: transparent;
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+.dropdown-item:hover {
+  color: var(--foreground);
+  background: var(--surface);
+}
